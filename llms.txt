@@ -21,7 +21,6 @@ An R package with an S3 Class for Vectors of 64bit Integers
   [`as.POSIXlt(`*`<integer64>`*`)`](https://bit64.r-lib.org/reference/as.character.integer64.md)
   [`as.factor()`](https://bit64.r-lib.org/reference/as.character.integer64.md)
   [`as.ordered()`](https://bit64.r-lib.org/reference/as.character.integer64.md)
-  [`print(`*`<bitstring>`*`)`](https://bit64.r-lib.org/reference/as.character.integer64.md)
   [`as.list(`*`<integer64>`*`)`](https://bit64.r-lib.org/reference/as.character.integer64.md)
   : Coerce from integer64
 - [`as.data.frame(`*`<integer64>`*`)`](https://bit64.r-lib.org/reference/as.data.frame.integer64.md)
@@ -44,6 +43,13 @@ An R package with an S3 Class for Vectors of 64bit Integers
   [`order()`](https://bit64.r-lib.org/reference/bit64S3.md)
   [`mtfrm(`*`<integer64>`*`)`](https://bit64.r-lib.org/reference/bit64S3.md)
   : Turning base R functions into S3 generics for bit64
+- [`bitwNot()`](https://bit64.r-lib.org/reference/bitwise.md)
+  [`bitwAnd()`](https://bit64.r-lib.org/reference/bitwise.md)
+  [`bitwOr()`](https://bit64.r-lib.org/reference/bitwise.md)
+  [`bitwXor()`](https://bit64.r-lib.org/reference/bitwise.md)
+  [`bitwShiftL()`](https://bit64.r-lib.org/reference/bitwise.md)
+  [`bitwShiftR()`](https://bit64.r-lib.org/reference/bitwise.md) :
+  Bitwise Logical Operations
 - [`c(`*`<integer64>`*`)`](https://bit64.r-lib.org/reference/c.integer64.md)
   [`cbind(`*`<integer64>`*`)`](https://bit64.r-lib.org/reference/c.integer64.md)
   [`rbind(`*`<integer64>`*`)`](https://bit64.r-lib.org/reference/c.integer64.md)
@@ -174,7 +180,7 @@ An R package with an S3 Class for Vectors of 64bit Integers
   : Low-level intger64 methods for in-RAM sorting and ordering
 - [`rank(`*`<integer64>`*`)`](https://bit64.r-lib.org/reference/rank.integer64.md)
   : Sample Ranks from integer64
-- [`rep.integer64`](https://bit64.r-lib.org/reference/rep.integer64.md)
+- [`rep(`*`<integer64>`*`)`](https://bit64.r-lib.org/reference/rep.integer64.md)
   : Replicate elements of integer64 vectors
 - [`runif64()`](https://bit64.r-lib.org/reference/runif64.md) :
   integer64: random numbers

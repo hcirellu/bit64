@@ -52,10 +52,6 @@ as.integer64(x, ...)
 NA_integer64_
 ```
 
-## Format
-
-An object of class `integer64` of length 1.
-
 ## Arguments
 
 - x:
@@ -69,7 +65,8 @@ An object of class `integer64` of length 1.
 
 - keep.names:
 
-  Logical, default `FALSE`. If `TRUE`, the input's names are retained.
+  (Deprecated) Logical, default `FALSE`. If `TRUE`, the input's names
+  are retained.
 
 ## Value
 

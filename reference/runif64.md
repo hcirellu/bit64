@@ -71,20 +71,20 @@ repeated until the result is not a `NA_INTEGER64_`.
   var(as.double(runif64(1e4, 0, 2^40))/2^40)  # ~ = 1/12 = .08333
 #> [1] 0.0829365
 
-  table(sample(16, replace=FALSE))
+  table(sample.int(16, replace=FALSE))
 #> 
 #>  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 
 #>  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1 
   table(runif64(16, 1, 16, replace=FALSE))
 #> 
-#>  1  2  3  7  8 10 11 12 13 16 
-#>  1  2  3  1  1  1  2  2  1  2 
-  table(sample(16, replace=TRUE))
+#>  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16 
+#>  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1  1 
+  table(sample.int(16, replace=TRUE))
 #> 
-#>  1  2  3  4  5 10 11 13 14 15 16 
-#>  2  1  1  2  1  1  2  1  3  1  1 
+#>  3  4  5  6  7  8 10 11 13 14 16 
+#>  1  3  2  1  1  1  2  1  2  1  1 
   table(runif64(16, 1, 16, replace=TRUE))
 #> 
-#>  4  6  7  8 11 14 15 16 
-#>  3  1  1  4  2  2  2  1 
+#>  3  4  7  8  9 10 13 16 
+#>  3  2  3  1  1  2  2  2 
 ```

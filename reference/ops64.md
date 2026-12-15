@@ -66,21 +66,27 @@ e1 | e2
 
 ## Value
 
-`&`, [`|`](https://rdrr.io/r/base/Logic.html),
-[`!`](https://rdrr.io/r/base/Logic.html),
-[`!=`](https://rdrr.io/r/base/Comparison.html),
-[`==`](https://rdrr.io/r/base/Comparison.html), `<`, `<=`, `>`, `>=`
-return a logical vector
+- `&`, [`|`](https://rdrr.io/r/base/Logic.html),
+  [`!`](https://rdrr.io/r/base/Logic.html),
+  [`!=`](https://rdrr.io/r/base/Comparison.html),
+  [`==`](https://rdrr.io/r/base/Comparison.html), `<`, `<=`, `>`, `>=`
+  return a logical vector
 
-[`/`](https://rdrr.io/r/base/Arithmetic.html) returns a double vector
+- [`/`](https://rdrr.io/r/base/Arithmetic.html) returns a double vector
 
-[`+`](https://rdrr.io/r/base/Arithmetic.html),
-[`-`](https://rdrr.io/r/base/Arithmetic.html),
-[`*`](https://rdrr.io/r/base/Arithmetic.html),
-[`%/%`](https://rdrr.io/r/base/Arithmetic.html),
-[`%%`](https://rdrr.io/r/base/Arithmetic.html),
-[`^`](https://rdrr.io/r/base/Arithmetic.html) return a vector of class
-'integer64' or different class depending on the operands
+- [`+`](https://rdrr.io/r/base/Arithmetic.html),
+  [`-`](https://rdrr.io/r/base/Arithmetic.html),
+  [`*`](https://rdrr.io/r/base/Arithmetic.html),
+  [`%/%`](https://rdrr.io/r/base/Arithmetic.html),
+  [`%%`](https://rdrr.io/r/base/Arithmetic.html),
+  [`^`](https://rdrr.io/r/base/Arithmetic.html) return a vector of class
+  'integer64' or different class depending on the operands
+
+## Details
+
+[`^`](https://rdrr.io/r/base/Arithmetic.html) with 'integer' or
+'integer64' exponent now calculates the power precisely and returns an
+overflow warning, if an overflow appears.
 
 ## See also
 
